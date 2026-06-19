@@ -1,0 +1,13 @@
+# macOS built binaries / apps
+macos/ScreenMirror.app/
+macos/screen-mirror-server
+
+# Android Gradle / build
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+
+# OS files
+.DS_Store
